@@ -1,26 +1,44 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+
+.ordBtn {
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    cursor: pointer;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+.addBtn{
+    border: 1px solid transparent;
+    transition: all 0.4s ease;
+    cursor: pointer;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+.addBtn:hover {
+    background-color: white;
+    border: 1px solid red;
+    color: red;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.ordBtn:hover {
+    background-color: white;
+    border: 2px solid red;
+    color: red;
+}
+
+.navItem:hover {
+    text-decoration: underline;
+}
+
+
+.sc::-webkit-scrollbar {
+    height: 14px;
+}
+
+.sc::-webkit-scrollbar-thumb {
+    cursor: grab;
+    background: lab(56 75.15 49.16)
+}
+
+.sc::-webkit-scrollbar-track {
+    background: #c9c9c9;
 }
